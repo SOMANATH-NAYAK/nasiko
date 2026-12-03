@@ -1,6 +1,6 @@
 ![Nasiko](docs/assets/nasiko-runtime-banner.png)
 
-**Nasiko is the OpenRuntime for agents, coding harnesses, frameworks and tools.**<br />
+**Nasiko is the best OpenRuntime for agents, coding harnesses, frameworks and tools.**<br />
 Find the coding agents already running. See what each one costs, by harness and model. Route them to the models you choose while developers keep using their existing harness workflows.
 
 **[📚 Documentation](https://docs.nasiko.com)**  •  **[💬 Discord](https://discord.com/invite/HmnfkTfjFv)**  •  **[🐛 Report a bug](https://github.com/Nasiko-Labs/nasiko/issues)**
